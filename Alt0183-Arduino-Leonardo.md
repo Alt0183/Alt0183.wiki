@@ -23,7 +23,7 @@ Ces équipements peuvent permettrent de faciliter la réalisation de cet objet :
 ### Cablage :
 Cablage du bouton sur l'Arduino Leonardo :
 ![Cablage du bouton sur l'Arduino Leonardo ](https://github.com/guillaumemarion/Alt0183/Images/wiring_leo.png)
-![Cablage du bouton sur l'arduino ](https://github.com/guillaumemarion/Alt0183/Images/wiring_leo.png)
+![Cablage du bouton sur l'arduino ](https://github.com/guillaumemarion/Alt0183/blob/master/Images/wiring_leo.png)
 [[https://github.com/guillaumemarion/Alt0183/Images/wiring_leo.png|alt=Cablage du bouton sur l'arduino]]
 
 Cablage du bouton sur l'Arduino Leonardo Pro Mini :
