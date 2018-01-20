@@ -20,6 +20,10 @@ Si vous avez une idée ou une proposition d'amélioration mais que vous ne savez
 
 Pour celles et ceux qui savent utilsier GitHub, vous pouvez directement proposer des CAO de boitier à imprimer en 3D, des améliorations de codes, des exemples de boitiers réalisés avec d'autres cartes Arduino, etc...
 Pensez juste à ajouter une descriptions avant de commiter pour faciliter l'acceptation de vos modifications par les autres contributeur.rices
+Pour celles et ceux qui savent utilsier GitHub, vous pouvez directement proposer des CAO de boitier à imprimer en 3D, des améliorations de codes, des exemples de boitiers réalisés avec d'autres cartes Arduino, etc...
+Pensez à ajouter une descriptions avant de commiter pour faciliter l'acceptation de vos modifications par les autres contributeur.rices
+
+N'hésitez pas à aller faire un tour sur [la page "project"](https://github.com/guillaumemarion/Alt0183/projects/2) pour savoir quels sont les bugs ou les propositions d'améliorations à traiter et pour voir ce que font les autres.
 
 ### Organiser un atelier fabrication Alt0183
 
