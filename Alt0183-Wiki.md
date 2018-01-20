@@ -1,0 +1,3 @@
+Bienvenue sur le Wiki Alt0183! 
+
+Ici vous trouverez les instructions pour fabriquer Alt0183, contribuer au projet, etc...
